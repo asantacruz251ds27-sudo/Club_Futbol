@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Verde deportivo principal -->
+    <color name="club_primary">#1B5E20</color>
+    <color name="club_on_primary">#FFFFFF</color>
+    <color name="club_primary_container">#C8E6C9</color>
+    <color name="club_on_primary_container">#0A290D</color>
+
+    <!-- Acento dorado sutil y contenedor menta suave -->
+    <color name="club_secondary">#E6A100</color>
+    <color name="club_on_secondary">#1A1A1A</color>
+    <color name="club_secondary_container">#D7F0DC</color>
+    <color name="club_on_secondary_container">#0F3818</color>
+
+    <!-- Superficies y fondos neutros con ligero matiz natural -->
+    <color name="club_surface">#FFFFFF</color>
+    <color name="club_background">#F6F8F6</color>
+    <color name="club_on_surface">#191C1A</color>
+    <color name="club_surface_variant">#DFE4DF</color>
+    <color name="club_on_surface_variant">#4E5750</color>
+    <color name="club_surface_container">#EDF2EE</color>
+    <color name="club_outline">#818C83</color>
+    <color name="club_outline_variant">#C4CCC5</color>
+
+    <!-- Estados de error -->
+    <color name="club_error">#B3261E</color>
+    <color name="club_on_error">#FFFFFF</color>
+    <color name="club_error_container">#F9DEDC</color>
+    <color name="club_on_error_container">#410E0B</color>
+</resources>
